@@ -1,0 +1,9 @@
+# Entorno virtual (se regenera, no es código)
+venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Sistema macOS
+.DS_Store
